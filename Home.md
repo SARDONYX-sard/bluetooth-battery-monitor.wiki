@@ -1,11 +1,17 @@
-Welcome to the bluetooth-battery-monitor wiki!
+## Supported Features
 
-Next feature
+- [x] Bluetooth classic device search
+- [x] Battery information acquisition for Bluetooth classic
+- [x] Autostart at PC startup
+- [x] Battery information acquisition interval setting
+- [x] CSS customization
 
-- [ ] Cannot switch the display of remaining capacity to the selected device in real time (requires a reboot to switch)
+## Unsupported Features
 
-- [ ] Would like to use device icons rather than text for better visual clarity.
+- [ ] Bluetooth LE device search
+- [ ] Battery information acquisition for Bluetooth LE
+- [ ] Localization
 
-![2023-04-15 (1)](https://user-images.githubusercontent.com/68905624/232173704-0d520b75-f77f-43bd-86d5-3c18a6861d30.png)
+![Bluetooth battery monitor GUI](https://user-images.githubusercontent.com/68905624/233191197-0c2906b7-c823-41dc-a417-11abac34474e.png)
 
-![2023-04-15 (2)](https://user-images.githubusercontent.com/68905624/232173706-9c4ac7a4-a73a-480f-b416-5461822b85a9.png)
+![settings page](https://user-images.githubusercontent.com/68905624/233191832-4e314825-0b5b-484d-baeb-7c0d3dbdaee9.png)
