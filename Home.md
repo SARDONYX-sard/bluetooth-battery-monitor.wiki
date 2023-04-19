@@ -6,11 +6,16 @@
 - [x] Battery information acquisition interval setting
 - [x] CSS customization
 
-## Unsupported Features
+## Features to be implemented
 
+- [ ] Support pages including links to source code pages, license information, version information, etc.
+- [ ] Abundant CSS options
+- [ ] Localization
+
+## Unsupported Features(Reason: the author does not have a supported device.)
 - [ ] Bluetooth LE device search
 - [ ] Battery information acquisition for Bluetooth LE
-- [ ] Localization
+
 
 ![Bluetooth battery monitor GUI](https://user-images.githubusercontent.com/68905624/233191197-0c2906b7-c823-41dc-a417-11abac34474e.png)
 
