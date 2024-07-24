@@ -46,7 +46,7 @@
 </div>
 
 <div>
-   <img src="https://raw.githubusercontent.com/SARDONYX-sard/bluetooth-battery-monitor/0.3.0//gui/backend/icons/battery/battery-10.png" alt="bluetooth battery monitor icon"/>
+   <img src="https://raw.githubusercontent.com/SARDONYX-sard/bluetooth-battery-monitor/main/gui/backend/icons/battery/battery-10.png" alt="bluetooth battery monitor icon"/>
 </div>
 
 3. The icon will change according to the battery %.
