@@ -37,6 +37,20 @@
 
 ## Wiki
 
+1. When the application is launched, an icon will appear on the taskbar.
+
+2. When the Bluetooth Classic battery information is successfully acquired, the icon will switch to battery reporting.
+
+<div>
+   <img src="https://raw.githubusercontent.com/SARDONYX-sard/bluetooth-battery-monitor/0.3.0//gui/backend/icons/battery/battery-100.png" alt="bluetooth battery monitor icon"/>
+</div>
+
+<div>
+   <img src="https://raw.githubusercontent.com/SARDONYX-sard/bluetooth-battery-monitor/0.3.0//gui/backend/icons/battery/battery-10.png" alt="bluetooth battery monitor icon"/>
+</div>
+
+3. The icon will change according to the battery %.
+
 - If you want to change the design: `Settings` page -> `Editor/Preset` tab -> Click `Preset1`
 
 - background image randomization(NOTE: Script execution is at your own risk.)
