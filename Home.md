@@ -42,7 +42,7 @@
 2. When the Bluetooth Classic battery information is successfully acquired, the icon will switch to battery reporting.
 
 <div>
-   <img src="https://raw.githubusercontent.com/SARDONYX-sard/bluetooth-battery-monitor/0.3.0//gui/backend/icons/battery/battery-100.png" alt="bluetooth battery monitor icon"/>
+   <img src="https://github.com/SARDONYX-sard/bluetooth-battery-monitor/blob/main/gui/backend/icons/battery/battery-100.png?raw=true" alt="bluetooth battery monitor icon"/>
 </div>
 
 <div>
