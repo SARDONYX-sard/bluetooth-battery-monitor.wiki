@@ -15,9 +15,6 @@
     </a>
 </div>
 
-![index](https://github.com/user-attachments/assets/4b09ce2a-40b9-424c-8f5c-cb716d2771da)
-![settings](https://github.com/user-attachments/assets/09d9ac9f-df5d-4736-8bc2-f32d27d0c099)
-
 ## Getting Started for User
 
 - [Release Page](https://github.com/SARDONYX-sard/bluetooth-battery-monitor/releases)
@@ -41,13 +38,14 @@
 
 2. When the Bluetooth Classic battery information is successfully acquired, the icon will switch to battery reporting.
 
-<div>
-   <img src="https://github.com/SARDONYX-sard/bluetooth-battery-monitor/blob/main/gui/backend/icons/battery/battery-100.png?raw=true" alt="bluetooth battery monitor icon"/>
-</div>
+- Hover the mouse over the icon to see `<device name> <battery>%`.
+- Left-click once on the icon: Opens the Bluetooth device information list.
+- Right click on the icon: Opens a small menu
 
-<div>
-   <img src="https://raw.githubusercontent.com/SARDONYX-sard/bluetooth-battery-monitor/main/gui/backend/icons/battery/battery-10.png" alt="bluetooth battery monitor icon"/>
-</div>
+The circle on that side shows the percentage, and if you choose to show unconnected devices in the tray, the area around them will turn gray.
+Example: Icon with 80% battery information and no connection.
+
+![{FB9E0583-6873-48AD-8304-58FDBF7CCE87}](https://github.com/user-attachments/assets/d195bcb5-cddd-4e69-a58c-31846bc3d3c1)
 
 3. The icon will change according to the battery %.
 
