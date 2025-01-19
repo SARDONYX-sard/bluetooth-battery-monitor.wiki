@@ -32,7 +32,11 @@
 - &#x2612; Bluetooth LE device search
 - &#x2612; Battery information acquisition for Bluetooth LE
 
-## Wiki
+## Device List menu image
+
+![Device List](https://github.com/user-attachments/assets/d6bf2e5c-2ed5-4dec-9260-3bbc99a44552)
+
+## How to use?
 
 1. When the application is launched, an icon will appear on the taskbar.
 
