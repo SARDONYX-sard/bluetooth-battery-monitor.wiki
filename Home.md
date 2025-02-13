@@ -68,8 +68,9 @@ Example: Icon with 80% battery information and no connection.
   --autofill-color: #691c3747;
   --convert-btn-color: #ab2b7e6e;
   --error-color: #ff1655;
-  --hover-btn-color: #ff89898b;
-  --hover-convert-btn-color: #fd3b3b6e;
+  --hover-btn-color: #c9623db3;
+  --hover-convert-btn-color: #cd2c6c95;
+  --main-bg-color: #2223;
   --theme-color: #ff8e16;`;
   const preset2 = `
   --autofill-color: #5eb1ef24;
@@ -85,29 +86,47 @@ Example: Icon with 80% battery information and no connection.
   --main-bg-color: #222a;
   --theme-color: rgb(185, 185, 90);`;
 
-  let preset =/** @type{const} */ preset2;
+  /**
+   * Generates a random image URL and selects a corresponding theme preset.
+   * @returns A tuple containing the image URL and the CSS preset.
+   */
   const getRandomUrl = () => {
-    const imgNumList = [1543801, 1547163, 4589833, 7325003, 14133639];
+    /** 
+     * @typedef {typeof preset1} Preset1
+     * @typedef {typeof preset2} Preset2
+     * @typedef {typeof preset4} Preset4
+     * @typedef {Preset1|Preset2|Preset4} PresetType
+     * @type {PresetType}
+     */
+    let preset = preset2;
+    const imgNumList = (() => {
+      if (window.location.pathname === '/') {
+        return /** @type {const} */ ([1547163, 4589833, 7325003, 14133639]) // I'll leave out blue in data-gird because it's hard to see.
+      }
+      return /** @type {const} */ ([1543801, 1547163, 4589833, 7325003, 14133639])
+    })();
 
     const imgNum = imgNumList[Math.floor(Math.random() * imgNumList.length)];
     if ([1547163, 14133639].includes(imgNum)) {
-      preset = preset1;
+      preset = preset1; // orenge theme
     } else if ([4589833, 7325003].includes(imgNum)) {
-      preset = preset4;
+      preset = preset4; // green theme
     }
-    return `https://images.pexels.com/photos/${imgNum}/pexels-photo-${imgNum}.jpeg`;
+    const url = /** @type {const} */ (`https://images.pexels.com/photos/${imgNum}/pexels-photo-${imgNum}.jpeg`);
+    return /** @type {const} */ ([url, preset])
   };
 
-  const img = getRandomUrl();
-  // Change the background on each page.(JS is executed every time, so the same variable is fine.)
-  dynImg(/** index */ img, /** settings */ img);
+  const [url, preset] = getRandomUrl();
+  dynImg(url, preset);
 
   /**
    * Change the background on each page.
-   * @param {string} indexUrl - Image URI of index(converter) page
-   * @param {string} settingsUrl - Image URI of settings page
+   * @template {string} T
+   * @template {string} U
+   * @param {T} imgUrl - Image URI
+   * @param {U} preset - CSS vars
    */
-  function dynImg(indexUrl, settingsUrl) {
+  function dynImg(imgUrl, preset) {
     const commonVariables = `
         --image-position-x: center;
         --image-position-y: center;
@@ -117,15 +136,11 @@ Example: Icon with 80% battery information and no connection.
 `;
     const style = document.getElementById('dyn-style') ?? document.createElement('style');
     style.id = 'dyn-style';
-    const currentPage = window.location.pathname;
-    if (currentPage === '/') {
-      style.innerHTML = `:root { ${commonVariables} --image-url: url('${indexUrl}');  }`;
-    } else if (currentPage === '/settings') {
-      style.innerHTML = `:root { ${commonVariables} --image-url: url('${settingsUrl}'); }`;
-    }
+    style.innerHTML = `:root { ${commonVariables} --image-url: url('${imgUrl}'); }`;
     document.body.appendChild(style);
   }
 })();
+
 ```
 
 ## Licenses
